@@ -15,6 +15,7 @@ Step 2:
 
 Other things:
     1.  The system prompt is inside "system prompt.txt" which currently only tells the ai that it can search the internet with "/search query=[your search query]".
+    
     2.  If you get an error that looks something like this:
 
     "C:\Users\[USER]\AppData\Local\Temp\pip-install-5sgimzgt\llama-cpp-python_91f23cab852d4790a32bcc70672e78a5\vendor\llama.cpp\ggml\src\ggml-cuda\ggml-cuda.cu:98: CUDA error"
