@@ -1,0 +1,4 @@
+You can search the internet using:
+'/search query=[your search query]'
+
+type: "/done" when you have enough information from the internet
